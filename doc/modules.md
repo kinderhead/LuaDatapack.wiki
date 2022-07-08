@@ -4,24 +4,9 @@
 
 ## Table of contents
 
-### Functions
+### Modules
 
-- [say](modules.md#say)
-
-## Functions
-
-### say
-
-▸ **say**(`msg`): `void`
-
-Runs the `say` command
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | `string` | Message |
-
-#### Returns
-
-`void`
+- [entity](modules/entity.md)
+- [index](modules/index.md)
+- [source](modules/source.md)
+- [vec3d](modules/vec3d.md)
