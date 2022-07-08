@@ -12,14 +12,15 @@
 
 ### say
 
-▸ **say**(`this`, `msg`): `void`
+▸ **say**(`msg`): `void`
+
+Runs the `say` command
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `this` | `void` |
-| `msg` | `string` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `msg` | `string` | Message |
 
 #### Returns
 
