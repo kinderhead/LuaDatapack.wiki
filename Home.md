@@ -1,1 +1,1 @@
-Init
+Welcome to the LuaDatapack Wiki!
